@@ -16,6 +16,3 @@ No API keys, database or external AI. Searches are not saved.
 - `checked_on: null`: needs verification.
 - `unconfirmed`: fields to verify against the official page.
 - Before changing either, open the official source and read it.
-
-## Next
-Verify all records, add 7-17 more schemes, add Hindi.
