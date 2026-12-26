@@ -3,9 +3,9 @@ Informational guide to Indian welfare schemes. Not production-ready.
 
 ## Run
     python -m venv .venv
-    source .venv/bin/activate      # Windows: .venv\Scripts\activate
+    source .venv/bin/activate                   # Windows: .venv\Scripts\activate
     pip install -r requirements.txt
-    python app.py                  # open http://127.0.0.1:5000
+    python app.py                              # open http://127.0.0.1:5000
 
 ## How it works
 `static/index.html` -> `POST /api/match` -> `app.py` -> `schemes.json`.
