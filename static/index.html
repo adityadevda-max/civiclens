@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CivicLens</title>
+<style>
+:root{--ink:#132a4a;--paper:#f3f6fa;--blue:#1d4fa3;--ok:#146344;--warn:#8a4b00}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 16px}h1{font:700 2.2rem/1.15 Georgia,serif;margin:0 0 8px}
+textarea,select,button{font:inherit;padding:10px;border:1px solid #8496b0;border-radius:6px;color:var(--ink);background:#fff}
+textarea{width:100%;box-sizing:border-box}button{cursor:pointer}.go{background:var(--blue);color:#fff}
+:focus-visible{outline:3px solid #e8a317}label{display:inline-block;margin:8px 8px 0 0}
+article{background:#fff;border-left:6px solid var(--warn);padding:16px;margin:16px 0}article.ok{border-color:var(--ok)}
+.tag{color:var(--warn);font-weight:600}.ok>.tag{color:var(--ok)}dt{font-weight:700;margin-top:10px}dd{margin:0}
+</style>
+<main><h1>Find government schemes that may fit you</h1>
+<p>Describe your situation in simple English. Do not enter Aadhaar, bank details or passwords.</p>
+<label for="text">Your situation</label><textarea id="text" rows="3"></textarea>
+<p><button class="go" id="go">Find schemes</button></p>
+<div id="samples">Try: </div><div id="ask"></div><div id="out" aria-live="polite"><p>No search yet. Type a sentence or pick an example above.</p></div>
+<p><small>CivicLens is an informational guide, not a government service. A match does not mean you qualify. Confirm details with the official portal or department.</small></p></main>
+<script>
+const $=id=>document.getElementById(id);
+["I am a college student looking for financial help","I am a small farmer who needs support","I sell from a street stall and need a loan"].forEach(t=>{const b=document.createElement("button");b.textContent=t;b.onclick=()=>{$("text").value=t;reset();search()};$("samples").append(b," ")});
+const Q={role:["I am a",[["student","Student"],["farmer","Farmer"],["vendor","Street vendor"],["artisan","Artisan"],["worker","Worker"],["other","Other"]]],
+state:["State",[["Madhya Pradesh","Madhya Pradesh"],["Other","Another state or UT"]]],
+age:["Age group",[["0-17","Under 18"],["18-40","18 to 40"],["41-50","41 to 50"],["51-70","51 to 70"],["71-120","Over 70"]]],
+income:["Yearly family income",[["250000","Up to Rs 2.5 lakh"],["450000","Rs 2.5 to 4.5 lakh"],["800000","Rs 4.5 to 8 lakh"],["800001","Above Rs 8 lakh"]]]};
+let answers={};
+function reset(){answers={};$("ask").innerHTML=""}
+function card(s){const row=(label,k)=>`<dt>${label}${s.unconfirmed.includes(k)?" (please verify)":""}</dt><dd>${s[k]}</dd>`;
+return `<article class="${s.checked_on?"ok":""}"><h2>${s.name}</h2><div class="tag">${s.checked_on?"Key facts matched to an official source on "+s.checked_on:"Needs verification"}</div>
+${s.flags.map(f=>`<p class="tag">${f}</p>`).join("")}<p>${s.what}${s.checked_on?"":" (please verify)"}</p>
+<details><summary>Eligibility, benefits and how to apply</summary><dl>${row("Who may be eligible","who")}${row("Key requirements","needs")}${row("Benefits","benefit")}${row("How to apply","steps")}<dt>Deadline or status</dt><dd>${s.status}</dd></dl><p>${s.note}</p></details>
+<p><a href="${s.url}" target="_blank" rel="noopener">${s.checked_on?"Read the official source":"Open the official website (link not checked)"}</a></p></article>`}
+async function search(){const text=$("text").value.trim();
+if(!text){$("out").textContent="Describe your situation first.";return}
+if(/\d(?:[ -]?\d){8,}/.test(text)){$("out").textContent="Remove long ID, phone or account numbers, then search again.";return}
+try{const r=await fetch("/api/match",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text,...answers})});
+if(!r.ok)throw 0;const d=await r.json();
+d.ask.forEach(k=>{if($(k))return;const l=document.createElement("label");l.textContent=Q[k][0]+" ";const s=new Option("Skip","");const sel=document.createElement("select");sel.id=k;sel.add(s);Q[k][1].forEach(([v,t])=>sel.add(new Option(t,v)));sel.onchange=()=>{answers[k]=sel.value;search()};l.append(sel);$("ask").append(l)});
+$("out").innerHTML=d.results.length?`<p>${d.results.length} possible matches. Answer the optional questions to narrow them.</p>`+d.results.map(card).join(""):"<p>No match in this small dataset. Try words like student, farmer, health or pension, or search myscheme.gov.in.</p>"}
+catch{$("out").textContent="Could not reach the app. Check that python app.py is running."}}
+$("go").onclick=()=>{reset();search()};
+</script></html>

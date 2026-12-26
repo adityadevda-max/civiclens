@@ -1,0 +1,442 @@
+[
+ {
+  "id": "pmkisan",
+  "name": "PM-KISAN",
+  "roles": [
+   "farmer"
+  ],
+  "keys": [
+   "farmer",
+   "farm",
+   "kisan",
+   "land",
+   "agriculture",
+   "support"
+  ],
+  "what": "Income support for farmer families",
+  "who": "Families with cultivable land in their name; higher-income exclusions apply",
+  "needs": "Land records, Aadhaar-linked bank account, e-KYC (submit only on the official portal)",
+  "benefit": "Rs 6,000 a year in three instalments of Rs 2,000",
+  "steps": "Register at pmkisan.gov.in (Farmers Corner) or through a Common Service Centre",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2146932",
+  "checked_on": "2026-12-24",
+  "unconfirmed": [
+   "needs",
+   "steps"
+  ],
+  "age": null,
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "csss",
+  "name": "PM-USP Scholarship for College and University Students",
+  "roles": [
+   "student"
+  ],
+  "keys": [
+   "student",
+   "college",
+   "scholarship",
+   "fees",
+   "financial",
+   "btech"
+  ],
+  "what": "Scholarship for college students",
+  "who": "Students with family income up to Rs 4.5 lakh; merit rules apply",
+  "needs": "Class 12 marks, income certificate, admission proof",
+  "benefit": "Rs 12,000 a year for the first three years, Rs 20,000 in years four and five",
+  "steps": "Apply on the National Scholarship Portal, scholarships.gov.in",
+  "url": "https://www.education.gov.in/node/21262",
+  "checked_on": "2026-12-24",
+  "unconfirmed": [
+   "needs",
+   "steps"
+  ],
+  "age": null,
+  "max_income": 450000,
+  "state": null,
+  "note": "Ask your college about merit cut-off and renewal rules.",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "csis",
+  "name": "PM-USP Interest Subsidy (CSIS)",
+  "roles": [
+   "student"
+  ],
+  "keys": [
+   "student",
+   "college",
+   "loan",
+   "education",
+   "interest",
+   "fees",
+   "btech"
+  ],
+  "what": "Interest help on education loans",
+  "who": "Technical or professional course students with family income up to Rs 4.5 lakh",
+  "needs": "Education loan, income certificate, approved institution",
+  "benefit": "Full interest subsidy during the moratorium on loans up to Rs 10 lakh",
+  "steps": "Ask your lending bank or use the PM-Vidyalaxmi portal",
+  "url": "https://education.gov.in/sites/upload_files/mhrd/files/PIB2071134.pdf",
+  "checked_on": "2026-12-24",
+  "unconfirmed": [
+   "needs",
+   "steps"
+  ],
+  "age": null,
+  "max_income": 450000,
+  "state": null,
+  "note": "Other scholarships or fee reimbursement can affect eligibility.",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "vidyalaxmi",
+  "name": "PM-Vidyalaxmi Education Loan",
+  "roles": [
+   "student"
+  ],
+  "keys": [
+   "student",
+   "college",
+   "loan",
+   "education",
+   "fees",
+   "financial"
+  ],
+  "what": "Education loans for higher studies",
+  "who": "Students admitted to institutions covered by the scheme",
+  "needs": "Admission proof and income documents",
+  "benefit": "Collateral-free, guarantor-free loan; interest help depends on income",
+  "steps": "Apply on the PM-Vidyalaxmi portal",
+  "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2290079",
+  "checked_on": "2026-12-24",
+  "unconfirmed": [
+   "who",
+   "needs",
+   "steps"
+  ],
+  "age": null,
+  "max_income": null,
+  "state": null,
+  "note": "Check that your college is covered and check the current income limit.",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "pmsby",
+  "name": "PM Suraksha Bima Yojana",
+  "roles": [
+   "student",
+   "farmer",
+   "vendor",
+   "artisan",
+   "worker"
+  ],
+  "keys": [
+   "insurance",
+   "accident",
+   "protection",
+   "worker"
+  ],
+  "what": "Low-cost accident insurance",
+  "who": "Bank or post office account holders aged 18 to 70",
+  "needs": "A bank or post office account",
+  "benefit": "Accident cover for a premium of Rs 20 a year",
+  "steps": "Enrol through your bank or post office",
+  "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Aug/2nd/English/files/basic-html/page18.html",
+  "checked_on": "2026-12-24",
+  "unconfirmed": [
+   "who",
+   "needs",
+   "steps",
+   "what"
+  ],
+  "age": [
+   18,
+   70
+  ],
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "pmjjby",
+  "name": "PM Jeevan Jyoti Bima Yojana",
+  "roles": [
+   "farmer",
+   "vendor",
+   "artisan",
+   "worker"
+  ],
+  "keys": [
+   "insurance",
+   "life",
+   "family",
+   "protection"
+  ],
+  "what": "Low-cost life insurance",
+  "who": "Bank account holders aged 18 to 50",
+  "needs": "A bank account with auto-debit",
+  "benefit": "Rs 2 lakh life cover for Rs 436 a year",
+  "steps": "Enrol through your bank",
+  "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/May/1st/English/files/basic-html/page44.html",
+  "checked_on": "2026-12-24",
+  "unconfirmed": [
+   "who",
+   "needs",
+   "steps"
+  ],
+  "age": [
+   18,
+   50
+  ],
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "apy",
+  "name": "Atal Pension Yojana",
+  "roles": [
+   "farmer",
+   "vendor",
+   "artisan",
+   "worker"
+  ],
+  "keys": [
+   "pension",
+   "old",
+   "retirement",
+   "savings"
+  ],
+  "what": "Pension savings scheme",
+  "who": "Bank account holders aged 18 to 40 who do not pay income tax",
+  "needs": "A bank account and regular contributions",
+  "benefit": "A pension after age 60; contribution depends on the amount chosen",
+  "steps": "Enrol through your bank or post office",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251",
+  "checked_on": "2026-12-24",
+  "unconfirmed": [
+   "benefit",
+   "steps"
+  ],
+  "age": [
+   18,
+   40
+  ],
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "pmfby",
+  "name": "PM Fasal Bima Yojana",
+  "roles": [
+   "farmer"
+  ],
+  "keys": [
+   "farmer",
+   "crop",
+   "insurance",
+   "damage",
+   "rain"
+  ],
+  "what": "Crop insurance",
+  "who": "Not checked yet. See the official portal.",
+  "needs": "Not checked yet. See the official portal.",
+  "benefit": "Not checked yet. See the official portal.",
+  "steps": "Not checked yet. See the official portal.",
+  "url": "https://pmfby.gov.in/",
+  "checked_on": null,
+  "unconfirmed": [
+   "what",
+   "who",
+   "needs",
+   "benefit",
+   "steps"
+  ],
+  "age": null,
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "kcc",
+  "name": "Kisan Credit Card",
+  "roles": [
+   "farmer"
+  ],
+  "keys": [
+   "farmer",
+   "loan",
+   "credit",
+   "crop"
+  ],
+  "what": "Credit for farming needs",
+  "who": "Not checked yet. See the official portal.",
+  "needs": "Not checked yet. See the official portal.",
+  "benefit": "Not checked yet. See the official portal.",
+  "steps": "Not checked yet. See the official portal.",
+  "url": "https://www.myscheme.gov.in/",
+  "checked_on": null,
+  "unconfirmed": [
+   "what",
+   "who",
+   "needs",
+   "benefit",
+   "steps"
+  ],
+  "age": null,
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "pmjay",
+  "name": "Ayushman Bharat PM-JAY",
+  "roles": [
+   "student",
+   "farmer",
+   "vendor",
+   "artisan",
+   "worker",
+   "other"
+  ],
+  "keys": [
+   "health",
+   "hospital",
+   "treatment",
+   "medical",
+   "illness"
+  ],
+  "what": "Health cover for hospital care",
+  "who": "Not checked yet. See the official portal.",
+  "needs": "Not checked yet. See the official portal.",
+  "benefit": "Not checked yet. See the official portal.",
+  "steps": "Not checked yet. See the official portal.",
+  "url": "https://pmjay.gov.in/",
+  "checked_on": null,
+  "unconfirmed": [
+   "what",
+   "who",
+   "needs",
+   "benefit",
+   "steps"
+  ],
+  "age": null,
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "svanidhi",
+  "name": "PM SVANidhi",
+  "roles": [
+   "vendor"
+  ],
+  "keys": [
+   "vendor",
+   "street",
+   "hawker",
+   "stall",
+   "loan",
+   "business"
+  ],
+  "what": "Loans for street vendors",
+  "who": "Not checked yet. See the official portal.",
+  "needs": "Not checked yet. See the official portal.",
+  "benefit": "Not checked yet. See the official portal.",
+  "steps": "Not checked yet. See the official portal.",
+  "url": "https://pmsvanidhi.mohua.gov.in/",
+  "checked_on": null,
+  "unconfirmed": [
+   "what",
+   "who",
+   "needs",
+   "benefit",
+   "steps"
+  ],
+  "age": null,
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "vishwakarma",
+  "name": "PM Vishwakarma",
+  "roles": [
+   "artisan"
+  ],
+  "keys": [
+   "artisan",
+   "craft",
+   "carpenter",
+   "tailor",
+   "potter",
+   "tools",
+   "skill"
+  ],
+  "what": "Support for traditional artisans",
+  "who": "Not checked yet. See the official portal.",
+  "needs": "Not checked yet. See the official portal.",
+  "benefit": "Not checked yet. See the official portal.",
+  "steps": "Not checked yet. See the official portal.",
+  "url": "https://pmvishwakarma.gov.in/",
+  "checked_on": null,
+  "unconfirmed": [
+   "what",
+   "who",
+   "needs",
+   "benefit",
+   "steps"
+  ],
+  "age": null,
+  "max_income": null,
+  "state": null,
+  "note": "",
+  "status": "Deadline and application status not verified."
+ },
+ {
+  "id": "mmvy",
+  "name": "Mukhyamantri Medhavi Vidyarthi Yojana (MP)",
+  "roles": [
+   "student"
+  ],
+  "keys": [
+   "student",
+   "college",
+   "fees",
+   "scholarship",
+   "btech"
+  ],
+  "what": "Fee help for meritorious students in Madhya Pradesh",
+  "who": "Not checked yet. See the official portal.",
+  "needs": "Not checked yet. See the official portal.",
+  "benefit": "Not checked yet. See the official portal.",
+  "steps": "Not checked yet. See the official portal.",
+  "url": "https://scholarshipportal.mp.nic.in/",
+  "checked_on": null,
+  "unconfirmed": [
+   "what",
+   "who",
+   "needs",
+   "benefit",
+   "steps"
+  ],
+  "age": null,
+  "max_income": null,
+  "state": "Madhya Pradesh",
+  "note": "",
+  "status": "Deadline and application status not verified."
+ }
+]
